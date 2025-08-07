@@ -1,0 +1,84 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+body {
+    background-color: #f4f4f4;
+    font-size: 10px;
+}
+
+
+.tracker {
+    width: 300px;
+    height: 200px;
+    margin: 50px auto;
+    background-color: rgb(254, 254, 253);
+    color: #333;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(15, 15, 15, 0.1);
+    border-radius: 8px;
+}
+.tracker h1 {
+    font-size: 1.3rem;
+    padding-top: 25px;
+}
+.quote-mark{
+    padding: 4px;
+    color: #007bff;
+}
+
+.quote-text {
+    padding: 4px;
+}
+
+.quote-author {
+    padding: 4px;
+}
+#new-quote {
+    padding: 5px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    width: 90px;
+    margin: 20px auto;
+    gap: 5px;
+
+}
+#new-quote:hover {
+    background-color: #0056b3;
+    cursor: pointer;
+}
+#previous-quote {
+    padding: 5px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    width: 90px;
+    margin: 20px auto;
+    gap: 5px;
+
+}
+#previous-quote:hover {
+    background-color: #0056b3;
+    cursor: pointer;
+}
+#auto-quote{
+    padding: 5px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    width: 90px;
+    margin: 20px auto;
+    display: inline-block;
+    gap: 5px;
+}
+#auto-quote:hover {
+    background-color: #0056b3;
+    cursor: pointer;
+}
